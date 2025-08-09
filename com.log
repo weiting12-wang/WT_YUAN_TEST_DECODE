@@ -1,0 +1,1 @@
+LD_LIBRARY_PATH=./lib ./sc710_NVENC_DEC   --p_port kernel:eth0   --udp_port 20000   --width 3840   --height 2160   --fps 30   --payload_type 112

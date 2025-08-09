@@ -1,0 +1,14 @@
+CC=g++
+TARGET=DecodH264_X11console
+SRC=h264_decoder.cpp
+OBJ=$(SRC:%.cpp=%.o)
+CFLAGS=-I./include/
+LDFLAGS= -lX11 -L./lib/ -lqcap -lpthread -Wl,-rpath-link=./lib/
+
+$(TARGET): $(OBJ)
+	$(CC) $^ -o $@ $(LDFLAGS) $(CFLAGS)
+
+%.o: %.cpp
+	$(CC) -g -c $< $(CFLAGS) -o $@
+clean:
+	rm -f $(TARGET) 

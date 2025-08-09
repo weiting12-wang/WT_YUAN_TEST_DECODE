@@ -1,0 +1,14 @@
+LD_LIBRARY_PATH=./lib ./sc710_NVENC_DEC   --p_port kernel:eth0   --udp_port 20000   --width 3840   --height 2160   --fps 30   --payload_type 112
+Module __zz_log__ init...
+Module __zz_log__ init...
+[4:09:32:728] DEBUG[zznvdec_blocking]: Start decoder...
+Opening in BLOCKING MODE 
+NvMMLiteOpen : Block : BlockType = 261 
+NvMMLiteBlockCreate : Block : BlockType = 261 
+[4:09:32:783] DEBUG[zznvdec_blocking]: Start decoder... DONE
+[4:09:32:783] DEBUG[zznvdec_blocking]: DecoderMain: begins
+[4:09:32:783] DEBUG[zznvdec_blocking]: DecoderMain(453): wait for V4L2_EVENT_RESOLUTION_CHANGE...
+[4:09:32:803] ERROR[ZzAudioRenderer]: Start(224): unexpected value, mSoundNum=4294967295
+[4:09:32:803] ERROR[QCAPShareRecord]: Start(1224): mAudioRenderer.Start() failed, qres=5
+Segmentation fault (core dumped)
+
